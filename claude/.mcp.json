@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "biggy": {
+      "type": "http",
+      "url": "https://mcp.biggy.io/mcp"
+    }
+  }
+}

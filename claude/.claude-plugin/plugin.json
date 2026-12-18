@@ -1,0 +1,23 @@
+{
+  "name": "biggy",
+  "displayName": "Biggy",
+  "version": "3.0.1",
+  "description": "Investigate incidents, trace them to recent changes, see who is on call and find runbooks with Biggy, BigPanda's AI agent for IT operations.",
+  "author": {
+    "name": "BigPanda",
+    "email": "support@bigpanda.io",
+    "url": "https://www.bigpanda.io/our-product/ai-incident-assistant/"
+  },
+  "homepage": "https://www.bigpanda.io/our-product/ai-incident-assistant/",
+  "license": "MIT",
+  "keywords": [
+    "aiops",
+    "incident-management",
+    "itsm",
+    "on-call",
+    "observability",
+    "servicenow",
+    "bigpanda",
+    "mcp"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "bigpanda",
+  "owner": {
+    "name": "BigPanda"
+  },
+  "metadata": {
+    "description": "Plugins from BigPanda for IT operations teams."
+  },
+  "plugins": [
+    {
+      "name": "biggy",
+      "source": "./claude",
+      "description": "Investigate incidents, trace them to recent changes, see who is on call and find runbooks with Biggy, BigPanda's AI agent for IT operations."
+    }
+  ]
+}
