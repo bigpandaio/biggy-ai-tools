@@ -9,8 +9,12 @@
     "url": "https://www.bigpanda.io/our-product/ai-incident-assistant/"
   },
   "homepage": "https://www.bigpanda.io/our-product/ai-incident-assistant/",
+  "repository": "https://github.com/bigpandaio/biggy-ai-tools",
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://app.biggy.io/privacy",
+  "termsOfServiceUrl": "https://www.bigpanda.io/terms-of-service/",
+  "supportUrl": "https://www.bigpanda.io/customer-support/",
+  "documentationUrl": "https://docs.bigpanda.io/en/ai-incident-assistant--ia-",
   "license": "MIT",
   "keywords": [
     "aiops",
