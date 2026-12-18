@@ -9,14 +9,14 @@ BigPanda's AI agent for IT operations teams.
 | --------- | ------------------------------------------------------------------------------------------------------ |
 | `claude/` | The Biggy plugin for Claude (claude.ai, Cowork and Claude Code). See its [README](./claude/README.md). |
 
-The plugin contains only text: skills, a README and the address of the Biggy MCP server
+The plugin contains only text and its icon: skills, a README and the address of the Biggy MCP server
 (`https://mcp.biggy.io/mcp`). It has no hooks, no scripts and no local server.
 
 ## Install in Claude Code
 
 ```bash
 claude plugin marketplace add bigpandaio/biggy-ai-tools
-claude plugin install biggy@bigpanda
+claude plugin install biggy@bigpanda-biggy
 ```
 
 Then run `/mcp`, choose `biggy` and sign in with your Biggy account.

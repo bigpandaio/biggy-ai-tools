@@ -45,7 +45,7 @@ Questions are read-only. When the `ask_biggy_act` tool is available on your conn
 
 ## Data and privacy
 
-- The plugin contains only text: skills, this README and the connector address. It has no hooks, no scripts and no local server, and it runs no code on your computer.
+- The plugin contains only text and its icon: skills, this README and the connector address. It has no hooks, no scripts and no local server, and it runs no code on your computer.
 - When Claude calls a Biggy tool, Claude sends your question, and the conversation id for a follow-up, to `https://mcp.biggy.io/mcp` over HTTPS. You sign in through OAuth at `https://app.biggy.io`. The plugin holds no password, token or API key.
 - Biggy reads from the tools your organization connected and returns the answer with links to the sources. Biggy keeps the conversation in your Biggy organization, where you can open it again.
 - The plugin sends data to no other service.

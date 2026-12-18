@@ -9,6 +9,8 @@
     "url": "https://www.bigpanda.io/our-product/ai-incident-assistant/"
   },
   "homepage": "https://www.bigpanda.io/our-product/ai-incident-assistant/",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://app.biggy.io/privacy",
   "license": "MIT",
   "keywords": [
     "aiops",
